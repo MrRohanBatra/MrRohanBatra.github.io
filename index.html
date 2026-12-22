@@ -1,15 +1,235 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <!-- <link rel="icon" type="image/svg+xml" href="https://github.com/mrrohanbatra.png" /> -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rohan Batra</title>
-    <link rel="shortcut icon" href="https://github.com/mrrohanbatra.png" type="image/x-icon">
-    <script type="module" crossorigin src="/assets/index-C6RXCvt_.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DnlRzGU8.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rohan Batra, backend and IoT developer</title>
+<meta name="description" content="Rohan Batra builds Java and Python backends, and the ESP32 devices that talk to them. B.Tech IT student at JIIT Noida.">
+<link rel="canonical" href="https://mrrohanbatra.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rohan Batra, backend and IoT developer">
+<meta property="og:description" content="Java and Python backends, and the ESP32 devices that talk to them.">
+<meta property="og:url" content="https://mrrohanbatra.github.io/">
+<meta property="og:image" content="https://mrrohanbatra.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2340d9">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1030);--ink:light-dark(#10142b,#eef1ff);--soft:light-dark(#4b5170,#aeb6dd);--line:light-dark(#d5d9ea,#2a3266);--field:light-dark(#2340d9,#1a2fa8);--link:light-dark(#2340d9,#9fb2ff);--accent:#ff7a59}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,60px);font-weight:800}
+h2{font-size:clamp(30px,3.6vw,42px);font-weight:800}
+h3{font-size:24px;font-weight:800}
+p{margin:0;max-width:62ch}
+a{color:var(--link);text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#10142b;padding:10px;z-index:2}
+
+.top{background:var(--field);color:#fff;overflow:hidden}
+.top a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;padding:16px max(5vw,18px)}
+nav a{text-decoration:none;font-weight:500;padding:10px 0}
+nav a:hover{text-decoration:underline}
+nav a:first-child{font-weight:800;font-size:19px;margin-right:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:end;padding:0 max(5vw,18px);max-width:calc(1180px + 10vw);margin:auto}
+.say{align-self:center;padding-block:20px 120px}
+.say p{font-size:19px;margin-top:20px;max-width:44ch;color:#dfe5ff}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{font:600 16px Figtree,system-ui,sans-serif;min-height:48px;display:inline-flex;align-items:center;padding:0 22px;border-radius:999px;border:2px solid #fff;background:none;color:#fff;text-decoration:none;cursor:pointer}
+.btn.full{background:#fff;color:#1a2fa8!important}
+.btn:hover{background:#ffffff26}.btn.full:hover{background:#dfe5ff}
+.btn.pour{background:var(--accent);border-color:var(--accent);color:#2a0d04}.btn.pour:hover{background:#ff9378}
+.btn:disabled{opacity:.55;cursor:default}
+.toy svg{display:block;width:100%;height:auto;overflow:visible}
+.ctl{background:#10142b;color:#fff}
+.ctl .in{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:18px max(5vw,18px);max-width:calc(1180px + 10vw)}
+.ctl p{flex:1 1 300px;font-size:16px;color:#cfd6f7}
+.ctl .btns{margin:0}
+
+.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);margin-top:44px;padding-bottom:48px;align-items:center}
+.lead h3{font-size:clamp(28px,3vw,36px)}
+.lead p{margin-top:14px}
+.path{list-style:none;margin:0;padding:clamp(20px,3vw,34px);background:var(--field);color:#fff;border-radius:20px}
+.path li{position:relative;padding:0 0 24px 38px;font-size:16px;color:#dfe5ff}
+.path li:last-child{padding-bottom:0}
+.path b{display:block;color:#fff;font-size:18px}
+.path li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--accent)}
+.path li:not(:last-child)::after{content:"";position:absolute;left:7px;top:25px;bottom:-1px;width:2px;background:#ffffff66}
+.rows{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr) minmax(0,.8fr);gap:8px 36px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row h3 a{color:inherit;text-decoration:none}.row h3 a:hover{text-decoration:underline}
+.tech{color:var(--soft);font-size:15px}
+.more{margin-top:28px}
+
+.job{background:light-dark(#e3e8ff,#131a48)}
+.jobs{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:40px}
+.jobs h3+p{color:var(--soft);margin:6px 0 14px}
+.jobs ul{margin:0;padding-left:20px}.jobs li{margin-bottom:10px;max-width:60ch}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin:40px 0 0}
+dl div{border-top:2px solid var(--ink);padding-top:14px}dt{font-weight:800;font-size:20px}dd{margin:6px 0 0;color:var(--soft)}
+footer{background:var(--accent);color:#2a0d04}
+footer a{color:inherit;font-weight:600}
+footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+footer .mail{display:inline-block;margin-top:18px;font-size:clamp(19px,2.6vw,30px);font-weight:800;overflow-wrap:anywhere}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 24px}
+footer li a{display:inline-block;padding:10px 0}
+@media(max-width:820px){dl{grid-template-columns:repeat(2,minmax(0,1fr))}.hero,.lead,.jobs,footer .in{grid-template-columns:minmax(0,1fr)}.say{padding-block:20px 8px}.toy{max-width:520px;width:100%;margin:auto}.row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){nav a:first-child{flex:1 0 100%;padding-bottom:0}dl{grid-template-columns:minmax(0,1fr);gap:22px}}
+.wave{opacity:.25}.send .wave{animation:send .7s 2}.send .wave:nth-child(2){animation-delay:.12s}.send .wave:nth-child(3){animation-delay:.24s}
+@keyframes send{50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.send .wave{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<header class="top">
+  <nav aria-label="Main"><a href="/">Rohan Batra</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <div class="hero">
+    <div class="say">
+      <h1>I build backends, and the devices that talk to them</h1>
+      <p>I'm Rohan, a B.Tech IT student in Delhi. I work with Spring Boot and FastAPI during the day, and I like it best when an API call ends in something physical happening.</p>
+      <div class="btns"><a class="btn full" href="#work">See my work</a><a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1MB34ivyf7YW-QZ_PhYa8sx0bg83wBP5I">Download resume</a></div>
+    </div>
+    <div class="toy">
+      <svg viewBox="0 0 640 540" role="img" aria-label="A phone sending a request to an ESP32 water dispenser, which fills a glass">
+        <defs>
+          <linearGradient id="body" x2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cbd5ff"/></linearGradient>
+          <linearGradient id="wat" y2="1" x2="0"><stop stop-color="#a5e6ff"/><stop offset="1" stop-color="#3fb4f2"/></linearGradient>
+          <clipPath id="gl"><path d="M340 318h112l-9 130a10 10 0 0 1-10 9h-74a10 10 0 0 1-10-9z"/></clipPath>
+        </defs>
+        <circle cx="430" cy="250" r="235" fill="#fff" opacity=".09"/>
+        <path d="M-900 470H1600V560H-900z" fill="#10142b"/>
+        <ellipse cx="455" cy="486" rx="180" ry="9" fill="#000" opacity=".35"/>
+        <ellipse cx="135" cy="486" rx="92" ry="8" fill="#000" opacity=".35"/>
+        <!-- tank -->
+        <rect x="478" y="20" width="96" height="96" rx="16" fill="#8fdcff" opacity=".45"/><path d="M478 52q24-9 48 0t48 0v64h-96z" fill="#8fdcff"/><rect x="500" y="8" width="52" height="16" rx="5" fill="#ff7a59"/>
+        <!-- dispenser -->
+        <rect x="464" y="108" width="124" height="372" rx="18" fill="url(#body)"/>
+        <path d="M322 126a18 18 0 0 1 18-18h230a18 18 0 0 1 18 18v96H340a18 18 0 0 1-18-18z" fill="url(#body)"/>
+        <path d="M464 222h124v14H464z" fill="#10142b" opacity=".12"/>
+        <rect x="318" y="458" width="270" height="22" rx="9" fill="#dbe2ff"/>
+        <path d="M382 222h28v18a6 6 0 0 1-6 6h-16a6 6 0 0 1-6-6z" fill="#7d8bc9"/>
+        <!-- oled -->
+        <rect x="340" y="128" width="126" height="72" rx="8" fill="#10142b"/>
+        <text id="oled" x="403" y="163" text-anchor="middle" fill="#8fdcff" font-family="ui-monospace,Menlo,monospace" font-size="24" font-weight="700">100 ml</text>
+        <text id="stat" x="403" y="186" text-anchor="middle" fill="#8fdcff" font-family="ui-monospace,Menlo,monospace" font-size="14">ready</text>
+        <!-- esp32 -->
+        <g><rect x="490" y="256" width="72" height="150" rx="6" fill="#141a2e"/><rect x="501" y="266" width="50" height="62" rx="3" fill="#c3cad9"/><path d="M506 272h40v8h-40z" fill="#8b94a8"/><text x="526" y="308" text-anchor="middle" font-family="Figtree,sans-serif" font-size="13" font-weight="800" fill="#333c55">ESP32</text>
+          <path d="M495 262v138M557 262v138" stroke="#ffcf5a" stroke-width="4" stroke-dasharray="4 5"/>
+          <rect x="509" y="346" width="13" height="13" rx="2" fill="#c3cad9"/><rect x="530" y="346" width="13" height="13" rx="2" fill="#c3cad9"/><circle id="led" cx="526" cy="375" r="4" fill="#5a6480"/><rect x="515" y="391" width="22" height="18" rx="2" fill="#c3cad9"/></g>
+        <!-- stream + glass -->
+        <rect id="jet" x="391" y="246" width="10" height="0" rx="4" fill="#8fdcff"/>
+        <g clip-path="url(#gl)"><rect id="water" x="330" y="414" width="130" height="150" fill="url(#wat)"/></g>
+        <path d="M340 318h112l-9 130a10 10 0 0 1-10 9h-74a10 10 0 0 1-10-9z" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M354 334l6 96" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+        <!-- signal -->
+        <g id="sig" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path class="wave" d="M236 262q16 26 0 52"/><path class="wave" d="M258 246q26 42 0 84"/><path class="wave" d="M280 230q36 58 0 116"/></g>
+        <!-- phone -->
+        <rect x="58" y="166" width="156" height="316" rx="26" fill="#10142b"/><rect x="67" y="175" width="138" height="298" rx="18" fill="#f3f5ff"/><rect x="114" y="184" width="44" height="9" rx="4.500" fill="#10142b"/>
+        <g font-family="Figtree,sans-serif" fill="#10142b" text-anchor="middle"><text x="136" y="226" font-size="17" font-weight="800">HydroEcho</text>
+          <path d="M136 246c25 30 38 48 38 67a38 38 0 0 1-76 0c0-19 13-37 38-67z" fill="#3fb4f2"/><text id="ph" x="136" y="322" font-size="22" font-weight="800">100</text>
+          <rect x="82" y="372" width="108" height="36" rx="18" fill="#dbe2ff"/><text x="136" y="396" font-size="15" font-weight="600">100 ml</text>
+          <rect x="82" y="418" width="108" height="36" rx="18" fill="#ff7a59"/><text x="136" y="442" font-size="15" font-weight="600">250 ml</text></g>
+      </svg>
+    </div>
+  </div>
+  <div class="ctl"><div class="in">
+    <p id="msg" aria-live="polite">Try it. This is a drawing of HydroEcho, my ESP32 water dispenser. The real one also takes its orders over Wi-Fi.</p>
+    <div class="btns"><button class="btn" id="p100" data-ml="100">Pour 100 ml</button><button class="btn pour" id="p250" data-ml="250">Pour 250 ml</button></div>
+  </div></div>
+</header>
+
+<main>
+<section class="band" id="work"><div class="in">
+  <h2>Work</h2>
+  <div class="lead">
+    <div>
+      <h3>SeniorLife OS</h3>
+      <p>An assistant for older people in India. It keeps their documents safe, helps them find a nearby doctor, and shows which benefits they might get. The benefit schemes are made up for the demo.</p>
+      <p>It's a team project. I worked mainly on how it ships: the build pipeline, the Kubernetes setup and HTTPS. I also worked on the benefits check and the simpler, larger interface.</p>
+      <p class="tech">FastAPI, React, LangGraph, PostgreSQL, K3s, ArgoCD</p>
+      <p><a href="https://github.com/SeniorLife-Major/SeniorLifeOS">View SeniorLife OS on GitHub</a></p>
+    </div>
+    <ol class="path" aria-label="How a change reaches the server">
+      <li><b>Push to GitHub</b>GitHub Actions runs the pipeline in separate stages</li>
+      <li><b>Build the image</b>One Docker image for both amd64 and arm64</li>
+      <li><b>ArgoCD syncs</b>The cluster follows what's in the repo</li>
+      <li><b>K3s rolls it out</b>Rolling updates set up for zero downtime, with autoscaling and HTTPS</li>
+    </ol>
+  </div>
+  <div class="rows">
+    <article class="row"><h3><a href="https://github.com/MrRohanBatra/HydroEcho">HydroEcho</a></h3><p>The water dispenser at the top of this page. An ESP32 runs the pump for the amount you ask for and shows progress on a small OLED screen. It takes requests over HTTP or through SinricPro.</p><p class="tech">C++, ESP32, FreeRTOS, PlatformIO</p></article>
+    <article class="row"><h3><a href="https://github.com/MrRohanBatra/AutoVision">AutoVision</a></h3><p>Watches camera feeds, follows each vehicle and reads its number plate. You register plates and look them up through a Telegram bot.</p><p class="tech">Python, YOLOv8, SORT, OpenCV</p></article>
+    <article class="row"><h3><a href="https://github.com/MrRohanBatra/Fablefit">FableFit</a></h3><p>A clothing store with virtual try-on. I'm now building its Java backend, starting with sign-in, tenants and role-based permissions. The store itself comes next.</p><p class="tech">Java 21, Spring Boot, PostgreSQL</p></article>
+    <article class="row"><h3><a href="https://github.com/MrRohanBatra/agent">Local AI agent</a></h3><p>An assistant that runs on a local Qwen model. It remembers you between sessions, speaks its answers, and can use tools such as web search, GitHub, Spotify and the shell.</p><p class="tech">Python, Ollama, Piper TTS</p></article>
+    <article class="row"><h3><a href="https://github.com/MrRohanBatra/Payment_SDK">Payment notifier</a></h3><p>A Flutter plugin and server for payment notifications, with translation and text-to-speech so they can be read aloud.</p><p class="tech">Flutter, Node.js, Firebase</p></article>
+  </div>
+  <p class="more"><a href="https://github.com/MrRohanBatra?tab=repositories">All my repositories</a></p>
+</div></section>
+
+<section class="band job" id="experience"><div class="in">
+  <h2>Experience</h2>
+  <div class="jobs">
+    <div><h3>Technum Opus</h3><p>IoT and Integration Intern, June 2026 to now</p>
+      <ul><li>I own the integration service for a platform shared by many client companies. It gives the rest of the system one API, whichever outside provider is behind it.</li><li>Providers can be switched, and their data mapped, mostly through configuration instead of code changes.</li><li>I also worked on per-client authentication with secrets kept in Vault, and a two-level cache using Redis.</li></ul></div>
+    <div><h3>Rapipay Fintech</h3><p>Software Intern, June to July 2025</p>
+      <ul><li>I built an Express.js service that sends notifications according to each user's preferences, using Firebase Cloud Messaging.</li></ul>
+      <h3 style="margin-top:36px">JIIT Noida</h3><p>B.Tech in Information Technology, graduating July 2027</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="skills"><div class="in">
+  <h2>What I work with</h2>
+  <dl><div><dt>Languages</dt><dd>Java, Python, C++, JavaScript, Dart, SQL</dd></div><div><dt>Backend</dt><dd>Spring Boot, FastAPI, Express.js, gRPC, Kafka</dd></div><div><dt>Data</dt><dd>PostgreSQL, MongoDB, MySQL, Redis</dd></div><div><dt>Infrastructure</dt><dd>Docker, Kubernetes, ArgoCD, GitHub Actions, Linux</dd></div><div><dt>AI</dt><dd>LangChain, LangGraph, Ollama</dd></div><div><dt>Mobile and IoT</dt><dd>Flutter, Firebase, ESP32, Arduino, PlatformIO</dd></div></dl>
+</div></section>
+</main>
+
+<footer class="band" id="contact"><div class="in">
+  <div><h2>Get in touch</h2><a class="mail" href="mailto:rohanbatra.in@gmail.com">rohanbatra.in@gmail.com</a></div>
+  <ul><li><a href="https://github.com/MrRohanBatra">GitHub</a></li><li><a href="https://www.linkedin.com/in/rohan-batra160705">LinkedIn</a></li><li><a href="https://stackoverflow.com/users/30116699">Stack Overflow</a></li></ul>
+</div></footer>
+
+<script>
+{
+  const $=id=>document.getElementById(id), btns=[$('p100'),$('p250')];
+  const FULL=300, calm=matchMedia('(prefers-reduced-motion: reduce)');
+  let ml=100;
+  const draw=(pouring)=>{
+    const y=455-ml/FULL*122;
+    $('water').setAttribute('y',y);
+    $('jet').setAttribute('height',pouring?Math.max(0,y-244):0);
+    $('oled').textContent=Math.round(ml)+' ml';
+    $('ph').textContent=Math.round(ml);
+    $('stat').textContent=pouring?'pouring':'ready';
+    $('led').setAttribute('fill',pouring?'#ff7a59':'#5a6480');
+  };
+  const run=(to,ms,pouring)=>new Promise(done=>{
+    const from=ml; let t0;
+    if(calm.matches){ml=to;draw(false);return done()}
+    const step=t=>{t0??=t;const k=Math.min(1,(t-t0)/ms);ml=from+(to-from)*k;draw(pouring&&k<1);k<1?requestAnimationFrame(step):done()};
+    requestAnimationFrame(step);
+  });
+  const pour=async n=>{
+    btns.forEach(b=>b.disabled=true);
+    $('sig').classList.add('send');
+    if(ml)await run(0,500,false);
+    if(!calm.matches)await new Promise(r=>setTimeout(r,450));
+    await run(n,n*12,true);
+    $('sig').classList.remove('send');
+    $('msg').textContent='Poured '+n+' ml. On the real one, the ESP32 times the pump to measure this.';
+    btns.forEach(b=>b.disabled=false);
+  };
+  btns.forEach(b=>b.addEventListener('click',()=>pour(+b.dataset.ml)));
+  draw(false);
+}
+</script>
+</body>
 </html>
